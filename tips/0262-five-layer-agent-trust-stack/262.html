@@ -1,0 +1,53 @@
+<div class="title">The 5-Layer <em>Agent Trust Stack</em></div>
+<style>
+  .pyramid-wrap { position: relative; width: 100%; }
+  .pyramid-svg { display: block; width: 100%; height: auto; }
+  .callout { text-align: center; }
+  .credit { position: absolute; left: 32px; bottom: 20px; font-size: 20px; color: var(--muted); opacity: 0.85; }
+</style>
+<div class="pyramid-wrap">
+  <svg class="pyramid-svg" viewBox="0 0 1136 596" xmlns="http://www.w3.org/2000/svg">
+    <!-- Left axis: Higher leverage (pointing up) -->
+    <text x="80" y="28" text-anchor="middle" fill="#F2BE22" font-family="Lato, sans-serif" font-size="24" font-weight="700">Higher</text>
+    <text x="80" y="54" text-anchor="middle" fill="#F2BE22" font-family="Lato, sans-serif" font-size="24" font-weight="700">leverage</text>
+    <line x1="80" y1="548" x2="80" y2="86" stroke="#F2BE22" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="80,68 68,94 92,94" fill="#F2BE22"/>
+
+    <!-- Right axis: Higher cost (pointing down) -->
+    <line x1="1056" y1="44" x2="1056" y2="506" stroke="#E07A7A" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="1056,524 1044,498 1068,498" fill="#E07A7A"/>
+    <text x="1056" y="556" text-anchor="middle" fill="#E07A7A" font-family="Lato, sans-serif" font-size="24" font-weight="700">Higher</text>
+    <text x="1056" y="582" text-anchor="middle" fill="#E07A7A" font-family="Lato, sans-serif" font-size="24" font-weight="700">cost</text>
+
+    <!-- Inverted Pyramid: Top (158..978, y=20, w=820) to Apex (568, y=580, H=560) -->
+    <!-- Layer 1: y=20..124 -->
+    <polygon points="158,20 978,20 902,124 234,124" fill="#3D435C" stroke="#7A81A3" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="568" y="66" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="31" font-weight="700"><tspan fill="#F2BE22">1.</tspan> Codebase architecture</text>
+    <text x="568" y="102" text-anchor="middle" fill="#D5DAEB" font-family="Lato, sans-serif" font-size="21">clear module boundaries, strong types, consistent structure</text>
+
+    <!-- Layer 2: y=124..228 -->
+    <polygon points="234,124 902,124 826,228 310,228" fill="#353A50" stroke="#7A81A3" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="568" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="31" font-weight="700"><tspan fill="#F2BE22">2.</tspan> Static analysis &amp; tests</text>
+    <text x="568" y="206" text-anchor="middle" fill="#D5DAEB" font-family="Lato, sans-serif" font-size="21">lints, types, unit &amp; widget tests, CI</text>
+
+    <!-- Layer 3: y=228..332 -->
+    <polygon points="310,228 826,228 750,332 386,332" fill="#2E3245" stroke="#7A81A3" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="568" y="274" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="30" font-weight="700"><tspan fill="#F2BE22">3.</tspan> Runtime verification</text>
+    <text x="568" y="309" text-anchor="middle" fill="#D5DAEB" font-family="Lato, sans-serif" font-size="20">simulator runs, UI checks, PR evidence</text>
+
+    <!-- Layer 4: y=332..436 -->
+    <polygon points="386,332 750,332 674,436 462,436" fill="#272B3B" stroke="#7A81A3" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="568" y="378" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="29" font-weight="700"><tspan fill="#F2BE22">4.</tspan> Prose</text>
+    <text x="568" y="411" text-anchor="middle" fill="#D5DAEB" font-family="Lato, sans-serif" font-size="19">AGENTS.md, rules, skills</text>
+
+    <!-- Layer 5: y=436..580 -->
+    <polygon points="462,436 674,436 568,580" fill="#3D2930" stroke="#C96A6A" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="568" y="482" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="25" font-weight="700"><tspan fill="#E07A7A">5.</tspan> Human</text>
+    <text x="568" y="512" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="25" font-weight="700">review</text>
+
+    <!-- Subtle yellow top accent bar on Layer 1 -->
+    <line x1="158" y1="20" x2="978" y2="20" stroke="#F2BE22" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+</div>
+<div class="callout">💡 Let your tools and checks enforce the rules, not human review</div>
+<div class="credit">Inspired by Lauren Tan's Poteto Pyramid (@poteto)</div>

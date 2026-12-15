@@ -38,7 +38,7 @@ How I checked: Claude Code read the session logs in ~/.claude/projects and took 
 
 | Previous | Next |
 | -------- | ---- |
-| [Check Your Gradle, AGP and Kotlin Versions](../0260-check-gradle-agp-kotlin-versions/index.md) | |
+| [Check Your Gradle, AGP and Kotlin Versions](../0260-check-gradle-agp-kotlin-versions/index.md) | [The 5-Layer Agent Trust Stack](../0262-five-layer-agent-trust-stack/index.md) |
 
 <!-- TWITTER|https://x.com/biz84/status/2128073918116434337 -->
 <!-- LINKEDIN|https://www.linkedin.com/feed/update/urn:li:activity:7533839964472692736/ -->

@@ -40,7 +40,7 @@ Inspired by Lauren Tan's Poteto Pyramid (@poteto)
 
 | Previous | Next |
 | -------- | ---- |
-| [Claude Code Auto-Compact: Safety Net, Not a Plan](../0261-claude-code-autocompact/index.md) | |
+| [Claude Code Auto-Compact: Safety Net, Not a Plan](../0261-claude-code-autocompact/index.md) | [Separate Claude Code Environments with CLAUDE_CONFIG_DIR](../0263-claude-code-config-dir/index.md) |
 
 <!-- LINKEDIN|https://www.linkedin.com/feed/update/urn:li:activity:7538582109951750144/ -->
 <!-- TWITTER|https://x.com/biz84/status/2132808317223281021 -->

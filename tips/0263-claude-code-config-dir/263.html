@@ -1,0 +1,11 @@
+<div class="title">Separate <em>Claude Code</em> Environments</div>
+<p>Add aliases to <code>~/.zshrc</code> using <code>CLAUDE_CONFIG_DIR</code>:</p>
+<pre style="font-size: 26px; line-height: 1.65; padding: 28px 32px"><span class="k">alias</span> <span class="f">claude-p</span>=<span class="s">'<span class="hl"><span class="v">CLAUDE_CONFIG_DIR</span></span>=~/.claude-personal claude'</span>
+<span class="k">alias</span> <span class="f">claude-w</span>=<span class="s">'<span class="v">CLAUDE_CONFIG_DIR</span>=~/.claude-work claude'</span></pre>
+<p>Each profile isolates its own:</p>
+<ul>
+  <li><code>settings.json</code> &amp; permissions</li>
+  <li><em>MCP servers</em> &amp; <em>skills</em> (leaner <code>/context</code>)</li>
+  <li><em>Auth credentials</em> &amp; session history</li>
+</ul>
+<div class="callout">💡 Or split by stack instead: <code>claude-flutter</code>, <code>claude-web</code>, etc.</div>

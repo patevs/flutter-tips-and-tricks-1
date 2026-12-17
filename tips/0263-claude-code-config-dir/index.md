@@ -21,6 +21,10 @@ Each profile isolates its own:
 - MCP servers & skills (leaner /context)
 - Auth credentials & session history
 
+Run like this:
+$ claude-p # personal
+$ claude-w # work
+
 💡 Or split by stack instead: claude-flutter, claude-web, etc.
 -->
 
@@ -33,3 +37,6 @@ Each profile signs in once, and /resume only lists sessions from that profile.
 | Previous | Next |
 | -------- | ---- |
 | [The 5-Layer Agent Trust Stack](../0262-five-layer-agent-trust-stack/index.md) | |
+
+<!-- TWITTER|https://x.com/biz84/status/2133492116223304173 -->
+<!-- LINKEDIN|https://www.linkedin.com/feed/update/urn:li:activity:7539258060284944384/ -->

@@ -1,11 +1,29 @@
 <div class="title">Separate <em>Claude Code</em> Environments</div>
 <p>Add aliases to <code>~/.zshrc</code> using <code>CLAUDE_CONFIG_DIR</code>:</p>
-<pre style="font-size: 26px; line-height: 1.65; padding: 28px 32px"><span class="k">alias</span> <span class="f">claude-p</span>=<span class="s">'<span class="hl"><span class="v">CLAUDE_CONFIG_DIR</span></span>=~/.claude-personal claude'</span>
+<div style="position: relative">
+  <pre style="font-size: 26px; line-height: 1.65; padding: 28px 32px"><span class="k">alias</span> <span class="f">claude-p</span>=<span class="s">'<span class="hl"><span class="v">CLAUDE_CONFIG_DIR</span></span>=~/.claude-personal claude'</span>
 <span class="k">alias</span> <span class="f">claude-w</span>=<span class="s">'<span class="v">CLAUDE_CONFIG_DIR</span>=~/.claude-work claude'</span></pre>
-<p>Each profile isolates its own:</p>
-<ul>
-  <li><code>settings.json</code> &amp; permissions</li>
-  <li><em>MCP servers</em> &amp; <em>skills</em> (leaner <code>/context</code>)</li>
-  <li><em>Auth credentials</em> &amp; session history</li>
-</ul>
+  <span id="alias-anchor" style="position: absolute; bottom: 0; left: 716px; width: 80px; height: 1px"></span>
+</div>
+<div class="row" style="align-items: flex-start; gap: 28px">
+  <div style="flex: 0 0 auto; display: flex; flex-direction: column; gap: 24px">
+    <p>Each profile isolates its own:</p>
+    <ul>
+      <li><code>settings.json</code> &amp; permissions</li>
+      <li><em>MCP servers</em> &amp; <em>skills</em> (leaner <code>/context</code>)</li>
+      <li><em>Auth credentials</em> &amp; session history</li>
+    </ul>
+  </div>
+  <div style="flex: 1; display: flex; flex-direction: column">
+    <div style="height: 132px; display: flex; align-items: center; padding-left: 88px; padding-bottom: 24px">
+      <p style="font-size: 32px">Run like this:</p>
+    </div>
+    <div style="position: relative">
+      <span id="run-anchor" style="position: absolute; top: 0; left: 16px; width: 80px; height: 1px"></span>
+      <pre style="font-size: 24px; line-height: 1.65; padding: 22px 24px"><span class="p">$</span> <span class="f">claude-p</span> <span class="c"># personal</span>
+<span class="p">$</span> <span class="f">claude-w</span> <span class="c"># work</span></pre>
+    </div>
+  </div>
+</div>
 <div class="callout">💡 Or split by stack instead: <code>claude-flutter</code>, <code>claude-web</code>, etc.</div>
+<svg class="arrows"><path class="arrow" data-from="alias-anchor" data-to="run-anchor" data-bend="0.35"/></svg>
